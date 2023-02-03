@@ -34,7 +34,7 @@
 
 > Kod ten definiuje funkcję obliczania chińskiego twierdzenia o resztach. Przyjmuje ona dwa argumenty: tablicę a i tablicę m. Funkcja oblicza i zwraca rozwiązanie, jeśli istnieje. W przeciwnym razie zwraca -1.
 
-Wywołanie kodu 
+## Wywołanie kodu 
 ```java
     int[] m = {3, 5, 7};
     int[] a = {2, 3, 2};
