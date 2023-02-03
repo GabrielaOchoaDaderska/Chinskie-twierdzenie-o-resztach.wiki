@@ -33,5 +33,3 @@
 ## Opis kodu - [TwierdzenieReszt.java](https://github.com/GabrielaOchoaDaderska/Chinskie-twierdzenie-o-resztach/blob/main/TwierdzenieReszt.java)
 
 > Kod ten definiuje funkcję obliczania chińskiego twierdzenia o resztach. Przyjmuje ona dwa argumenty: tablicę a i tablicę m. Funkcja oblicza i zwraca rozwiązanie, jeśli istnieje. W przeciwnym razie zwraca -1.
-
-## Wywołanie kodu 
